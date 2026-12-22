@@ -1,0 +1,9 @@
+play/
+dist/
+build/
+__pycache__/
+RFI-Flight ASCII Processor.spec
+*.xlsxplay-win/
+.DS_Store
+output/
+app.spec
